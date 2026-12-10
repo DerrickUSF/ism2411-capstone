@@ -1,6 +1,6 @@
 # ISM2411 Capstone - Shipping & Delivery Analysis
 
-[Video Presentation - YouTube link to be added]
+(https://youtu.be/0h3NVPeHXQM?si=hOvfDUOjR2x_eFAO)
 
 **Name:** Derrick Ayala
 
